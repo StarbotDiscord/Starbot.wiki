@@ -1,4 +1,4 @@
-> **These instructions only work on Debian Testing or higher at the moment. Debian Stable doesn't have Python 3.5**
+> **These instructions only work on Debian Testing or higher at the moment. Debian Stable doesn't have Python 3.5. For Ubuntu, use 16.04 (Xenial) or higher.**
 
 This tutorial assumes you have sudo access and basic knowledge of the terminal.
 
