@@ -32,4 +32,4 @@ After doing that, you're good to go. Run `./run.sh` and watch it load!
 
 To get the bot to join your first server, copy the link below and replace the client ID with the one for your bot. You can find this on the bot's Discord Developers page. After it joins its first server, you can use the `!invite` command to create the invite link for you.
 
-https://discordapp.com/oauth2/authorize?client_id=286651597423902720&scope=bot&permissions=8
+https://discordapp.com/oauth2/authorize?client_id=CLIENT_ID_HERE&scope=bot&permissions=8
