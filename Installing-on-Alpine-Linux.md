@@ -10,7 +10,7 @@ First, you're going to need to install the packages needed by Starbot and its de
 
 After all of the above is installed, a second round of dependencies is required.
 
-`pip install discord.py pluginbase psutil pyparsing pyspeedtest tqdm`
+`pip3 install discord.py pluginbase psutil pyparsing pyspeedtest tqdm`
 
 ### Obtaining the code
 
