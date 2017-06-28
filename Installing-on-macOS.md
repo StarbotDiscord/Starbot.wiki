@@ -2,7 +2,7 @@
 
 1. Don't copy the `$ ` prefix for shell commands. They're used to indicate that the code is a command.
 
-### Installing Dependencies using Homebrew
+# Installing Dependencies using Homebrew
 
 First, we will install a package manager to help install Python 3. You can install it from [python.org](https://www.python.org/), but I've found that it throws SSL errors. Plus, using a package manager allows for easier updating of Python.
 
