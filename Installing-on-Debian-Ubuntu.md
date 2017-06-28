@@ -15,9 +15,7 @@ $ cat /etc/debian_version
 $ lsb_release -a
 ```
 
-***
-
-### Installing Dependencies
+# Installing Dependencies
 
 First, you're going to need to install the packages needed by Starbot and its dependencies.
 
