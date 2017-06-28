@@ -6,6 +6,8 @@
 
 First, we will install a package manager to help install Python 3. You can install it from [python.org](https://www.python.org/), but I've found that it throws SSL errors. Plus, using a package manager allows for easier updating of Python.
 
+Homebrew will auto automatically pull all of macOS's headers and libraries for development use. If you don't use Homebrew, you will need to manually install the command line tools or Xcode.
+
 I use [Homebrew](https://brew.sh/), and that's what this tutorial will use, but you're welcome to use a different one. The command below should install Homebrew.
 
 ```
