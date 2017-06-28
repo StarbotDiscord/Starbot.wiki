@@ -38,6 +38,8 @@ sudo xcodebuild -license
 
 Then install [MacPorts itself](https://www.macports.org/install.php), selecting the right one for your version of macOS.
 
+Now we can install Python and pip
+
 ```
 sudo port install python36 py36-pip
 ```
