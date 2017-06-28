@@ -25,6 +25,7 @@ $ brew install python3
 
 You can now follow [these instructions](https://github.com/StarbotDiscord/Starbot/wiki/Generic-Python-Instructions) to install the rest of the bot
 
+---
 ## Installing Dependencies using MacPorts
 
 You will first need to install Xcode and the Xcode Command Line Tools. You can find Xcode in the App Store,
