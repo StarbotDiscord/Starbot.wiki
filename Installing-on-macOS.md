@@ -1,7 +1,4 @@
-# Notes:
-
-1. Don't copy the `$ ` prefix for shell commands. They're used to indicate that the code is a command.
-2. This tutorial assumes you have basic knowledge of the shell.
+**Make sure to check out the [General Notes](https://github.com/StarbotDiscord/Starbot/wiki/General-Notes) page before using this guide**
 
 # Installing Dependencies using Homebrew
 
