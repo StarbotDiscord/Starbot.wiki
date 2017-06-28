@@ -1,6 +1,7 @@
 # Notes:
 
-Don't copy the `$ ` prefix for shell commands. They're used to indicate that the code is a command.
+1. Don't copy the `$ ` prefix for shell commands. They're used to indicate that the code is a command.
+2. Shells alternative to `bash` might not work. If you haven't knowingly changed from `bash`, you're *probably* fine.
 
 # Instructions:
 
