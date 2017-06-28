@@ -1,35 +1,41 @@
+# Notes:
+
+Don't copy the `$ ` prefix for shell commands. They're used to indicate that the code is a command.
+
+# Instructions:
+
 First we will install `virtualenv` to allow Starbot to not interfere with other bot's dependencies. If you're running Corpbot on the same machine, they use different copies of Discord.py and will conflict without this.
 ```
-pip3 install virtualenv
+$ pip3 install virtualenv
 ```
 Test that `virtualenv` is installed.
 ```
-virtualenv --version
+$ virtualenv --version
 ```
 Checkout Starbot from git for the latest stable copy
 ```
-git clone https://github.com/StarbotDiscord/Starbot.git
+$ git clone https://github.com/StarbotDiscord/Starbot.git
 ```
-Create the virtual environment for Starbot. This will make it have it's own copy of Python and the libraries used with it.
+Create the virtual environment for Starbot. This will make it have it's own copy of Python and the libraries used with it. We're using `--no-site-packages` to not include already installed Python packages. This is handy if you have Corpbot installed already.
 ```
-cd Starbot
-virtualenv env --no-site-packages
+$ cd Starbot
+$ virtualenv env --no-site-packages
 ```
 Activate the virtual environment using `source`, which includes all the variables and commands needed. This only affects the current shell session, any new ones won't be using this environment.
 ```
-source env/bin/activate
+$ source env/bin/activate
 ```
 Install Starbot dependencies
 ```
-pip3 install discord.py pluginbase psutil pyparsing pyspeedtest tqdm
+$ pip3 install discord.py pluginbase psutil pyparsing pyspeedtest tqdm
 ```
 You should grab a token for your bot [here](https://discordapp.com/developers/applications/me) by making a new application, creating a new bot user, and copying the token. An easy way to apply the token to Starbot is below.
 ```
-echo MY_TOKEN_HERE > token.txt
+$ echo MY_TOKEN_HERE > token.txt
 ```
 You're ready to run the bot now!
 ```
-./run.sh
+$ ./run.sh
 ```
 ---
 You can invite the bot to it's first server using this URL, replacing the `CLIENT_ID_HERE` with the client ID found in the bot's application page.
