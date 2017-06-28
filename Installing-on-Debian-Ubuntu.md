@@ -1,15 +1,15 @@
-# Notes:
-1. Don't copy the `$ ` prefix for shell commands. They're used to indicate that the code is a command.
-2. This tutorial assumes you have basic knowledge of the shell.
-3. You should be using at least either Debian 9 (Stretch) or Ubuntu 16.04 (Xenial). Newer versions should work fine too.
+**Make sure to check out the [General Notes](https://github.com/StarbotDiscord/Starbot/wiki/General-Notes) page before using this guide**
 
-4. To check what version of Debian you have, use the following command:
+# Notes:
+1. You should be using at least either Debian 9 (Stretch) or Ubuntu 16.04 (Xenial). Newer versions should work fine too.
+
+2. To check what version of Debian you have, use the following command:
 
 ```
 $ cat /etc/debian_version
 ```
 
-5. To check what version of Ubuntu you have, use the following command:
+3. To check what version of Ubuntu you have, use the following command:
 
 ```
 $ lsb_release -a
