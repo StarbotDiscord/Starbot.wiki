@@ -3,7 +3,7 @@
 2. This tutorial assumes you have basic knowledge of the shell.
 ***
 
-### Installing Dependencies
+# Installing Dependencies
 
 First, you're going to need to install the packages needed by Starbot and its dependencies.
 
