@@ -1,7 +1,7 @@
 **Make sure to check out the [General Notes](https://github.com/StarbotDiscord/Starbot/wiki/General-Notes) page before using this guide**
 
 # Notes:
-1. Shells alternative to `bash` might not work. If you haven't knowingly changed from `bash`, you're *probably* fine. You could try running `echo $0` to check.
+1. Shells alternative to `bash` might not work with `virtualenv`. If you haven't knowingly changed from `bash`, you're *probably* fine. You could try running `echo $0` to check.
 
 # Instructions:
 
