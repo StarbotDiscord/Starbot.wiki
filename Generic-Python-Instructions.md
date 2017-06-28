@@ -13,7 +13,7 @@ git clone https://github.com/StarbotDiscord/Starbot.git
 Create the virtual environment for Starbot. This will make it have it's own copy of Python and the libraries used with it.
 ```
 cd Starbot
-virtualenv env
+virtualenv env --no-site-packages
 ```
 Activate the virtual environment using `source`, which includes all the variables and commands needed. This only affects the current shell session, any new ones won't be using this environment.
 ```
