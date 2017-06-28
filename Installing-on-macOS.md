@@ -1,6 +1,11 @@
 **Make sure to check out the [General Notes](https://github.com/StarbotDiscord/Starbot/wiki/General-Notes) page before using this guide**
 
-# Installing Dependencies using Homebrew
+# Package Manager Choices
+
+- [Homebrew](https://github.com/StarbotDiscord/Starbot/wiki/Installing-on-macOS/#installing-dependencies-using-homebrew) (recommended)
+- [MacPorts](https://github.com/StarbotDiscord/Starbot/wiki/Installing-on-macOS/#installing-dependencies-using-macports)
+
+## Installing Dependencies using Homebrew
 
 First, we will install a package manager to help install Python 3. You can install it from [python.org](https://www.python.org/), but I've found that it throws SSL errors. Plus, using a package manager allows for easier updating of Python.
 
@@ -16,6 +21,25 @@ Next, we will install Python 3.
 
 ```
 $ brew install python3
+```
+
+You can now follow [these instructions](https://github.com/StarbotDiscord/Starbot/wiki/Generic-Python-Instructions) to install the rest of the bot
+
+## Installing Dependencies using MacPorts
+
+You will first need to install Xcode and the Xcode Command Line Tools. You can find Xcode in the App Store,
+ or [here](https://developer.apple.com/download/). You can get the Xcode Command Line Tools by running a developer command like `make` in the shell.
+
+Then agree to the Xcode license.
+
+```
+sudo xcodebuild -license
+```
+
+Then install [MacPorts itself](https://www.macports.org/install.php), selecting the right one for your version of macOS.
+
+```
+sudo port install python36 py36-pip
 ```
 
 You can now follow [these instructions](https://github.com/StarbotDiscord/Starbot/wiki/Generic-Python-Instructions) to install the rest of the bot
