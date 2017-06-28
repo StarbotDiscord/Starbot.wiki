@@ -18,7 +18,7 @@ $ /usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/inst
 Next, we will install Python 3.
 
 ```
-brew install python3
+$ brew install python3
 ```
 
 You can now follow [these instructions](https://github.com/StarbotDiscord/Starbot/wiki/Generic-Python-Instructions) to install the rest of the bot
