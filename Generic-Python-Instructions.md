@@ -38,7 +38,6 @@ You're ready to run the bot now!
 ```
 $ ./run.sh
 ```
----
 You can invite the bot to it's first server using this URL, replacing the `CLIENT_ID_HERE` with the client ID found in the bot's application page.
 
 https://discordapp.com/oauth2/authorize?client_id=CLIENT_ID_HERE&scope=bot&permissions=8
