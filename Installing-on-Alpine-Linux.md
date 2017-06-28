@@ -1,5 +1,6 @@
-This tutorial assumes you have sudo access and basic knowledge of the terminal.
-
+# Notes:
+1. Don't copy the `$ ` prefix for shell commands. They're used to indicate that the code is a command.
+2. This tutorial assumes you have basic knowledge of the shell.
 ***
 
 ### Installing Dependencies
