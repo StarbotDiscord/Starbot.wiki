@@ -20,7 +20,7 @@ $ lsb_release -a
 First, you're going to need to install the packages needed by Starbot and its dependencies.
 
 ```
-$ apt-get install python3 python3-pip git build-essential linux-headers-$(uname -r)
+$ sudo apt-get install python3 python3-pip git build-essential linux-headers-$(uname -r)
 ```
 
 You can now follow [these instructions](https://github.com/StarbotDiscord/Starbot/wiki/Generic-Python-Instructions) to install the rest of the bot
