@@ -1,7 +1,5 @@
 **Make sure to check out the [General Notes](https://github.com/StarbotDiscord/Starbot/wiki/General-Notes) page before using this guide**
 
-# THIS GUIDE IS A WORK IN PROGRESS AND WILL PROBABLY NOT WORK FOR YOU. YOU HAVE BEEN WARNED.
-
 # Installing Dependencies
 
 You should grab the latest [Python 3.6.X installer from here](https://www.python.org/downloads/) and install it. You'll probably want to keep packages in your appdata, or else you'll need to give your cmd.exe administrator permissions to install packages.
