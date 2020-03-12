@@ -5,7 +5,12 @@
 
 # Instructions:
 
-First we will install `virtualenv` to allow Starbot to not interfere with other bot's dependencies. If you're running Corpbot on the same machine, they use different copies of Discord.py and will conflict without this.
+Ensure your Python version is between 3.6 and 3.8, as these are the versions supported by the bot. If not, you will need to install a supported version.
+```
+python3 --version
+```
+
+Install `virtualenv` to allow Starbot to not interfere with other bot's dependencies. If you're running Corpbot on the same machine, they use different copies of Discord.py and will conflict without this.
 ```
 $ pip3 install virtualenv
 ```
@@ -28,7 +33,7 @@ $ source env/bin/activate
 ```
 Install Starbot dependencies
 ```
-$ pip3 install discord.py pluginbase psutil pyparsing pyspeedtest tqdm
+$ pip3 install discord.py pluginbase psutil pyspeedtest
 ```
 You should grab a token for your bot [here](https://discordapp.com/developers/applications/me) by making a new application, creating a new bot user, and copying the token. An easy way to apply the token to Starbot is below.
 ```
